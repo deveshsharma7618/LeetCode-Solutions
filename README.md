@@ -245,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0210-course-schedule-ii](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/0210-course-schedule-ii) |
 | [1192-critical-connections-in-a-network](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/1192-critical-connections-in-a-network) |
+| [2076-process-restricted-friend-requests](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 ## Biconnected Component
 |  |
 | ------- |
@@ -333,4 +334,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/3934-smallest-unique-subarray) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
