@@ -9,42 +9,24 @@
  */
 class Solution {
 public:
-    bool getAncestor(TreeNode* root, TreeNode* p, vector<TreeNode*>& pAnc) {
-        if (!root) {
-            return false;
-        }
+    TreeNode* lowestCommonAncestor(TreeNode* root, TreeNode* n1, TreeNode* n2) {
+        // bse cse
+        if (root == NULL)
+            return NULL;
 
-        // Add the current node to the path
-        pAnc.push_back(root);
+        // comp
+        if (root == n1 || root == n2)
+            return root;
+        TreeNode* left_s = lowestCommonAncestor(root->left, n1, n2);
+        TreeNode* right_s = lowestCommonAncestor(root->right, n1, n2);
 
-        // Check if the current node is the target
-        if (root == p) {
-            return true;
-        }
+        // chekc
+        if (left_s != NULL && right_s != NULL)
+            return root;
 
-        // Recurse on left and right subtrees
-        if (getAncestor(root->left, p, pAnc) ||
-            getAncestor(root->right, p, pAnc)) {
-            return true;
-        }
+        if (left_s != NULL)
+            return left_s;
 
-        // Target not found in either subtree; backtrack
-        pAnc.pop_back();
-        return false;
-    }
-
-    TreeNode* lowestCommonAncestor(TreeNode* root, TreeNode* p, TreeNode* q) {
-        vector<TreeNode*> qAnc;
-        vector<TreeNode*> pAnc;
-        getAncestor(root, q, qAnc);
-        getAncestor(root, p, pAnc);
-
-        for (int i = 0; i < min(qAnc.size(), pAnc.size()); i++) {
-            if (pAnc[i] != qAnc[i]) {
-                return pAnc[i - 1];
-            }
-        }
-
-        return qAnc[min(qAnc.size(), pAnc.size()) - 1];
+        return right_s;
     }
 };
