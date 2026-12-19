@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2073-time-needed-to-buy-tickets](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Stack
 |  |
@@ -254,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0844-backspace-string-compare](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Depth-First Search
 |  |
 | ------- |
