@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3524-find-x-value-of-array-i](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/3524-find-x-value-of-array-i) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
+| [3842-toggle-light-bulbs](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/3934-smallest-unique-subarray) |
 ## Queue
 |  |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2073-time-needed-to-buy-tickets](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2262-total-appeal-of-a-string](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/3934-smallest-unique-subarray) |
 ## Linked List
 |  |
@@ -264,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/deveshsharma7618/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
