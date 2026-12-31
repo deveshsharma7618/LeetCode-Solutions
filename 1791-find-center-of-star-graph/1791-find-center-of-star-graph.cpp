@@ -1,22 +1,12 @@
 class Solution {
 public:
     int findCenter(vector<vector<int>>& edges) {
-        set<int> s;
+        vector<int> firstnode = edges[0];
+        int f1 = firstnode[0], f2 = firstnode[1];
 
-        for (auto edge : edges) {
-            int u = edge[0];
-            int v = edge[1];
-            if (s.find(v) != s.end()) {
-                return v;
-            }
+        vector<int> secondnode = edges[1];
+        int s1 = secondnode[0], s2 = secondnode[1];
 
-            if (s.find(u) != s.end()) {
-                return u;
-            }
-            s.insert(u);
-            s.insert(v);
-        }
-
-        return -1;
+        return f1 == s1 || f1 == s2 ? f1 : f2;
     }
 };
